@@ -1,0 +1,78 @@
+name: AI PR Review
+
+on:
+  pull_request:
+    types: [opened, synchronize]
+
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pull-requests: write
+    
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      
+      - name: Get PR changes
+        id: changes
+        run: |
+          # 获取 PR 的变更文件列表
+          FILES=$(git diff --name-only origin/master...HEAD)
+          echo "files<<EOF" >> $GITHUB_OUTPUT
+          echo "$FILES" >> $GITHUB_OUTPUT
+          echo "EOF" >> $GITHUB_OUTPUT
+          
+          # 获取变更内容（限制大小）
+          DIFF=$(git diff origin/master...HEAD | head -n 500)
+          echo "diff<<EOF" >> $GITHUB_OUTPUT
+          echo "$DIFF" >> $GITHUB_OUTPUT
+          echo "EOF" >> $GITHUB_OUTPUT
+      
+      - name: AI Review with GLM
+        id: review
+        run: |
+          # 调用 GLM API 进行代码审查
+          RESPONSE=$(curl -s -X POST "${{ secrets.GLM_API_ENDPOINT }}" \
+            -H "Authorization: Bearer ${{ secrets.GLM_API_KEY }}" \
+            -H "Content-Type: application/json" \
+            -d '{
+              "model": "glm-4",
+              "messages": [
+                {
+                  "role": "system",
+                  "content": "你是一个代码审查专家。请审查以下代码变更，检查：\n1. 是否使用了 CSS 变量（var(--xxx)）而非硬编码颜色/间距\n2. 数据是否从 JSON 文件读取而非硬编码\n3. 样式是否使用了 scoped 隔离\n4. 是否有响应式设计（@media 断点）\n5. 是否只修改了允许的文件（views/*.vue, data/members.json, public/images/*）\n\n请用中文回复，格式为 Markdown。"
+                },
+                {
+                  "role": "user",
+                  "content": "变更文件：\n${{ steps.changes.outputs.files }}\n\n变更内容：\n${{ steps.changes.outputs.diff }}"
+                }
+              ],
+              "max_tokens": 1000,
+              "temperature": 0.3
+            }')
+          
+          # 解析响应并保存
+          REVIEW_CONTENT=$(echo "$RESPONSE" | jq -r '.choices[0].message.content' 2>/dev/null || echo "审查失败，请检查 API 配置")
+          echo "review<<EOF" >> $GITHUB_OUTPUT
+          echo "$REVIEW_CONTENT" >> $GITHUB_OUTPUT
+          echo "EOF" >> $GITHUB_OUTPUT
+      
+      - name: Post Review Comment
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const review = process.env.REVIEW_CONTENT;
+            if (review) {
+              await github.rest.issues.createComment({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                issue_number: context.issue.number,
+                body: `## 🤖 AI 代码审查报告\n\n${review}`
+              });
+            }
+        env:
+          REVIEW_CONTENT: ${{ steps.review.outputs.review }}
