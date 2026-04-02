@@ -21,8 +21,8 @@ jobs:
           OPENAI_KEY: ${{ secrets.OPENAI_KEY }}
           OPENAI_API_BASE: ${{ secrets.OPENAI_API_BASE }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          PR_AGENT.CONFIG.MODEL: "glm-4-flash"
-          PR_AGENT.CONFIG.MODEL_TURBO: "glm-4-flash"
+          PR_AGENT.CONFIG.MODEL: "GLM-4.7-Flash"
+          PR_AGENT.CONFIG.MODEL_TURBO: "GLM-4.7-Flash"
+          PR_AGENT.CONFIG.MODEL_WEAK: "GLM-4.7-Flash"
         with:
-          command: |
-            ${{ github.event_name == 'pull_request' && 'review' || 'answer' }}
+          command: review
