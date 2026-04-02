@@ -18,11 +18,11 @@ jobs:
       - name: PR Agent
         uses: Codium-ai/pr-agent@main
         env:
-          OPENAI_KEY: ${{ secrets.OPENAI_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_KEY }}
           OPENAI_API_BASE: ${{ secrets.OPENAI_API_BASE }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          LITELLM_MODEL: "GLM-4.7-Flash"
+          CONFIG.MODEL: "GLM-4.7-Flash"
           PR_AGENT.CONFIG.MODEL: "GLM-4.7-Flash"
-          PR_AGENT.CONFIG.MODEL_TURBO: "GLM-4.7-Flash"
-          PR_AGENT.CONFIG.MODEL_WEAK: "GLM-4.7-Flash"
         with:
           command: review
