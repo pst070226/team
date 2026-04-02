@@ -1,42 +1,23 @@
 <script setup>
-/**
- * HomeView.vue - 首页
- * 
- * 任务：设计并实现首页内容
- * 
- * 要求：
- * 1. 展示团队介绍、核心亮点
- * 2. 提供清晰的导航入口
- * 3. 响应式设计（移动端适配）
- * 4. 使用 CSS 变量（src/styles/variables.css）
- * 5. 数据从 members.json 读取
- * 
- * 参考：
- * - teamData.team.name（团队名称）
- * - teamData.team.slogan（团队口号）
- * - teamData.team.description（团队简介）
- */
-
 import teamData from '@/data/members.json'
-
-// TODO: 在此处添加你的逻辑
 </script>
 
 <template>
   <section class="home">
     <div class="container">
-      <!-- TODO: 实现首页内容 -->
-      
-      <!-- 建议结构：
-        1. Hero 区域：团队名称 + 口号 + 简介
-        2. 核心亮点：展示团队的 3-4 个特点
-        3. 导航入口：引导用户进入其他页面
-        4. 成员预览：简短展示四位成员
-      -->
-      
-      <div class="placeholder">
-        <h1>首页内容待实现</h1>
-        <p>请参考 README.md 中的任务清单完成此页面</p>
+      <div class="hero">
+        <h1 class="hero-title">TeamVerse 团队宇宙</h1>
+        <p class="hero-slogan">汇聚每一位成员的光芒</p>
+      </div>
+      <div class="features">
+        <div class="feature-card">
+          <h3>专业技能</h3>
+          <p>我们拥有丰富的技术经验</p>
+        </div>
+        <div class="feature-card">
+          <h3>创新能力</h3>
+          <p>持续探索新技术</p>
+        </div>
       </div>
     </div>
   </section>
@@ -45,35 +26,49 @@ import teamData from '@/data/members.json'
 <style scoped>
 .home {
   min-height: calc(100vh - 60px);
-  padding: var(--space-3xl) 0;
+  padding: 80px 0;
 }
 
-/* TODO: 实现你的样式 */
-
-/* 示例：使用 CSS 变量 */
-.container {
-  /* 已在 variables.css 中定义 */
-}
-
-.placeholder {
+.hero {
   text-align: center;
-  padding: var(--space-2xl);
-  color: var(--color-text-muted);
+  padding: 60px 20px;
+  background-color: #f5f5f5;
 }
 
-.placeholder h1 {
-  font-size: var(--font-3xl);
-  margin-bottom: var(--space-md);
+.hero-title {
+  color: #333333;
+  font-size: 36px;
+  margin-bottom: 20px;
 }
 
-.placeholder p {
-  font-size: var(--font-lg);
+.hero-slogan {
+  color: #666666;
+  font-size: 20px;
 }
 
-/* 响应式断点参考：
-  - sm: 640px
-  - md: 768px
-  - lg: 1024px
-  - xl: 1200px
-*/
+.features {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 40px 20px;
+}
+
+.feature-card {
+  padding: 25px;
+  border-radius: 12px;
+  background: #e8e8e8;
+  width: 200px;
+  text-align: center;
+}
+
+.feature-card h3 {
+  color: #2c2c2c;
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.feature-card p {
+  color: #7a7a7a;
+  font-size: 14px;
+}
 </style>
