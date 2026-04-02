@@ -40,7 +40,7 @@ jobs:
             -H "Authorization: Bearer ${{ secrets.GLM_API_KEY }}" \
             -H "Content-Type: application/json" \
             -d '{
-              "model": "glm-4",
+              "model": "glm-4-flash",
               "messages": [
                 {
                   "role": "system",
