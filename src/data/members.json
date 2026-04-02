@@ -1,0 +1,114 @@
+{
+  "team": {
+    "name": "TeamVerse",
+    "slogan": "团队宇宙，汇聚每一位成员的光芒",
+    "description": "TeamVerse 是我们的团队展示空间，在这里你可以认识每一位团队成员、了解我们的项目、见证我们的成长历程。",
+    "logo": "/images/common/logo.png"
+  },
+  "project": {
+    "name": "项目名称（请修改）",
+    "description": "项目简介（请修改）",
+    "startDate": "2026-03-01",
+    "techStack": [
+      "Vue 3",
+      "Vite",
+      "JavaScript"
+    ],
+    "goals": [
+      "目标1（请修改）",
+      "目标2（请修改）",
+      "目标3（请修改）"
+    ]
+  },
+  "members": [
+    {
+      "id": "member-1",
+      "name": "成员1姓名（请修改）",
+      "role": "角色（请修改）",
+      "avatar": "/images/members/avatar-1.jpg",
+      "bio": "个人简介（请修改）",
+      "skills": ["技能1", "技能2", "技能3"],
+      "responsibility": "负责模块（请修改）",
+      "social": {
+        "github": "https://github.com/",
+        "email": "email@example.com"
+      }
+    },
+    {
+      "id": "member-2",
+      "name": "成员2姓名（请修改）",
+      "role": "角色（请修改）",
+      "avatar": "/images/members/avatar-2.jpg",
+      "bio": "个人简介（请修改）",
+      "skills": ["技能1", "技能2", "技能3"],
+      "responsibility": "负责模块（请修改）",
+      "social": {
+        "github": "https://github.com/",
+        "email": "email@example.com"
+      }
+    },
+    {
+      "id": "member-3",
+      "name": "成员3姓名（请修改）",
+      "role": "角色（请修改）",
+      "avatar": "/images/members/avatar-3.jpg",
+      "bio": "个人简介（请修改）",
+      "skills": ["技能1", "技能2", "技能3"],
+      "responsibility": "负责模块（请修改）",
+      "social": {
+        "github": "https://github.com/",
+        "email": "email@example.com"
+      }
+    },
+    {
+      "id": "member-4",
+      "name": "成员4姓名（请修改）",
+      "role": "角色（请修改）",
+      "avatar": "/images/members/avatar-4.jpg",
+      "bio": "个人简介（请修改）",
+      "skills": ["技能1", "技能2", "技能3"],
+      "responsibility": "负责模块（请修改）",
+      "social": {
+        "github": "https://github.com/",
+        "email": "email@example.com"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "id": "milestone-1",
+      "date": "2026-03-01",
+      "title": "项目启动（请修改）",
+      "description": "里程碑描述（请修改）",
+      "status": "completed"
+    },
+    {
+      "id": "milestone-2",
+      "date": "2026-03-15",
+      "title": "需求分析完成（请修改）",
+      "description": "里程碑描述（请修改）",
+      "status": "completed"
+    },
+    {
+      "id": "milestone-3",
+      "date": "2026-04-01",
+      "title": "设计阶段（请修改）",
+      "description": "里程碑描述（请修改）",
+      "status": "in-progress"
+    },
+    {
+      "id": "milestone-4",
+      "date": "2026-04-15",
+      "title": "开发阶段（请修改）",
+      "description": "里程碑描述（请修改）",
+      "status": "pending"
+    },
+    {
+      "id": "milestone-5",
+      "date": "2026-05-01",
+      "title": "测试上线（请修改）",
+      "description": "里程碑描述（请修改）",
+      "status": "pending"
+    }
+  ]
+}
