@@ -6,8 +6,8 @@
     "logo": "/images/common/logo.png"
   },
   "project": {
-    "name": "项目名称（请修改）",
-    "description": "项目简介（请修改）",
+    "name": "TeamVerse 团队展示平台",
+    "description": "一个现代化的团队介绍网站，展示团队成员、项目信息和开发历程",
     "startDate": "2026-03-01",
     "techStack": [
       "Vue 3",
@@ -15,62 +15,62 @@
       "JavaScript"
     ],
     "goals": [
-      "目标1（请修改）",
-      "目标2（请修改）",
-      "目标3（请修改）"
+      "打造美观的团队展示页面",
+      "学习 Vue 3 组件化开发",
+      "实践团队协作流程"
     ]
   },
   "members": [
     {
       "id": "member-1",
-      "name": "成员1姓名（请修改）",
-      "role": "角色（请修改）",
+      "name": "成员1",
+      "role": "前端开发",
       "avatar": "/images/members/avatar-1.jpg",
-      "bio": "个人简介（请修改）",
-      "skills": ["技能1", "技能2", "技能3"],
-      "responsibility": "负责模块（请修改）",
+      "bio": "负责首页设计与实现，热爱用户体验设计",
+      "skills": ["Vue.js", "CSS", "UI设计"],
+      "responsibility": "首页模块",
       "social": {
         "github": "https://github.com/",
-        "email": "email@example.com"
+        "email": "member1@example.com"
       }
     },
     {
       "id": "member-2",
-      "name": "成员2姓名（请修改）",
-      "role": "角色（请修改）",
+      "name": "成员2",
+      "role": "前端开发",
       "avatar": "/images/members/avatar-2.jpg",
-      "bio": "个人简介（请修改）",
-      "skills": ["技能1", "技能2", "技能3"],
-      "responsibility": "负责模块（请修改）",
+      "bio": "负责成员展示页，擅长组件设计和数据渲染",
+      "skills": ["Vue.js", "JavaScript", "响应式设计"],
+      "responsibility": "成员展示模块",
       "social": {
         "github": "https://github.com/",
-        "email": "email@example.com"
+        "email": "member2@example.com"
       }
     },
     {
       "id": "member-3",
-      "name": "成员3姓名（请修改）",
-      "role": "角色（请修改）",
+      "name": "成员3",
+      "role": "前端开发",
       "avatar": "/images/members/avatar-3.jpg",
-      "bio": "个人简介（请修改）",
-      "skills": ["技能1", "技能2", "技能3"],
-      "responsibility": "负责模块（请修改）",
+      "bio": "负责项目介绍页，注重内容结构和信息架构",
+      "skills": ["Vue.js", "Markdown", "文档编写"],
+      "responsibility": "项目介绍模块",
       "social": {
         "github": "https://github.com/",
-        "email": "email@example.com"
+        "email": "member3@example.com"
       }
     },
     {
       "id": "member-4",
-      "name": "成员4姓名（请修改）",
-      "role": "角色（请修改）",
+      "name": "成员4",
+      "role": "前端开发",
       "avatar": "/images/members/avatar-4.jpg",
-      "bio": "个人简介（请修改）",
-      "skills": ["技能1", "技能2", "技能3"],
-      "responsibility": "负责模块（请修改）",
+      "bio": "负责时间线页面，擅长数据可视化和动效设计",
+      "skills": ["Vue.js", "CSS动画", "时间线组件"],
+      "responsibility": "时间线模块",
       "social": {
         "github": "https://github.com/",
-        "email": "email@example.com"
+        "email": "member4@example.com"
       }
     }
   ],
@@ -78,36 +78,36 @@
     {
       "id": "milestone-1",
       "date": "2026-03-01",
-      "title": "项目启动（请修改）",
-      "description": "里程碑描述（请修改）",
+      "title": "项目启动",
+      "description": "团队组建完成，确定项目方向和技术栈",
       "status": "completed"
     },
     {
       "id": "milestone-2",
       "date": "2026-03-15",
-      "title": "需求分析完成（请修改）",
-      "description": "里程碑描述（请修改）",
+      "title": "需求分析完成",
+      "description": "完成页面结构规划和功能需求文档",
       "status": "completed"
     },
     {
       "id": "milestone-3",
       "date": "2026-04-01",
-      "title": "设计阶段（请修改）",
-      "description": "里程碑描述（请修改）",
+      "title": "设计阶段",
+      "description": "UI设计稿完成，技术架构方案确定",
       "status": "in-progress"
     },
     {
       "id": "milestone-4",
       "date": "2026-04-15",
-      "title": "开发阶段（请修改）",
-      "description": "里程碑描述（请修改）",
+      "title": "开发阶段",
+      "description": "各模块并行开发，核心功能实现",
       "status": "pending"
     },
     {
       "id": "milestone-5",
       "date": "2026-05-01",
-      "title": "测试上线（请修改）",
-      "description": "里程碑描述（请修改）",
+      "title": "测试上线",
+      "description": "功能测试、Bug修复、正式发布",
       "status": "pending"
     }
   ]
